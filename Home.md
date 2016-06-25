@@ -1,8 +1,8 @@
-Tio estas sendependa projekto kiu serĉas en lia aŭdaco, esti elirpunkto por pli egaleca socio homa, teknologia kaj scienca senco.
-La bazo por tiu esploro estas la Venuso projekto, Jacque Fresco. Kiu serĉas havi socio bazita rimedoj. Kaj uzi kiel matris lingvo Expecting, kreitaj de L. L. Zamenhof.
+Tiu sendependa karaktero dezajno havas la intenco esti la deirpunkto por pli egaleca socio, homaj, teknologia kaj scienca senco.
+La bazo por tiu esploro estas Jacque Fresco la Venuso Project, kiu serĉas atingi socio bazita sur resursoj kaj uzas la tn matrico lingvo "Esperanto", kiu estis kreita de okulisto kaj filozofo pola, L. L. Zamenhof.
 
-Este é um projeto independente que busca em sua ousadia, ser o ponto de partida para uma sociedade mais igualitaria no sentido humano, tecnologico e cientifico.
-A base para esta pesquisa é o projeto venus, de Jacque Fresco. Que busca ter uma sociedade baseada em recursos. E usa como idioma matris o Esperando, criado por Ludwik Lejzer Zamenhof. 
+O presente projeto de caráter independente tem como intento ser o ponto de partida para uma sociedade mais igualitária,  no sentido humano, tecnológico e cientifico.
+A base para esta pesquisa é o projeto Vênus de Jacque Fresco, que busca alcançar uma sociedade baseada em recursos, bem como utiliza o idioma Matriz denominado "Esperanto" , que foi criado pelo Oftalmologista e filósofo Polonês, Ludwik Lejzer Zamenhof.
 
-This is an independent project that seeks in its daring, be the starting point for a more egalitarian society in human, technological and scientific sense.
-The basis for this research is the venus project, Jacque Fresco. Which seeks to have a society based resources. And use as matris language Expecting, created by L. L. Zamenhof.
+This independent character design has the intent to be the starting point for a more egalitarian society, human, technological and scientific sense.
+The basis for this research is Jacque Fresco's Venus Project, which seeks to achieve a society based on resources and uses the so-called matrix language "Esperanto", which was created by Ophthalmologist and philosopher Polish, L. L. Zamenhof.
